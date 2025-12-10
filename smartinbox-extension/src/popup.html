@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SmartInbox Settings</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="smartinbox-body">
+  <div class="smartinbox-popup">
+    <h1>SmartInbox</h1>
+    <p class="smartinbox-subtitle">
+      Basic settings & info
+    </p>
+
+    <label class="smartinbox-label">
+      <input type="checkbox" id="enable-gmail" />
+      Enable for Gmail
+    </label>
+
+    <label class="smartinbox-label">
+      <input type="checkbox" id="enable-slack" disabled />
+      Enable for Slack (future)
+    </label>
+
+    <p class="smartinbox-footer-text">
+      Prototype: currently calls a Python FastAPI backend on localhost.
+    </p>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
